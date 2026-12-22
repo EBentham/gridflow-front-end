@@ -5,7 +5,8 @@ __pycache__/
 dist/
 build/
 .idea/
-.claude/
+.claude/*
+!.claude/settings.json
 .codex-assessment-shots/
 
 # Agent harness state (local skills/lock files — not project source).
